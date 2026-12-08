@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 ## ŁUKASZ KORBASIEWICZ'S README
 
-**ŁUKASZ KORBASIEWICZ - Support Engineer @Supabase (previously Senior Support Engineer @GitLab** (he/his)
+**ŁUKASZ KORBASIEWICZ - Support Engineer @Supabase, previously Senior Support Engineer @GitLab** (he/his)
 
 ### Personally
 
@@ -48,7 +48,7 @@ Here are some ideas to get you started:
 
 ### What I assume about others
 
-- You are good at what you're doing (otherwise you won't be here).
+- You are good at what you're doing
 - [You mean well](https://about.gitlab.com/handbook/values/#assume-positive-intent)
 
 ### How to communicate with me
@@ -56,7 +56,7 @@ Here are some ideas to get you started:
 - I usually work between 9am - 6pm CE(S)T, however I do have non-linear workdays every now and then, so you can find me working at weird times. 2am here is 10am somewhere, right?
 - I'm _always_ up for a **coffee** chat.
 - I read email once a day.
-- Ask me anything. If I can help, I will do my best. If I cannot, I may know who can. 
+- Ask me anything. If I can help, I will do my best. If I cannot, I may know someone who can. 
 - Did I mention that **I** tend to **talk too much**? 
 - I can also sound like I know what I'm talking about even if I don't. Feel free to prove me wrong. I value learning more than being right.
 - If I say or do something wrong, please let me know. Cultural differences or ignorance can cause problems that are easy to avoid if communicated early enough.
